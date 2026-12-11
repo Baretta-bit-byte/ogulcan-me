@@ -11,7 +11,7 @@
       "name": "ogulcan-me",
       "description": "Personal Digital Garden & Portfolio — Next.js 16, Tailwind, Framer Motion, react-force-graph-2d",
       "html_url": "https://github.com/Baretta-bit-byte/ogulcan-me",
-      "pushed_at": "2026-12-10T13:03:30Z",
+      "pushed_at": "2026-12-11T08:53:53Z",
       "stargazers_count": 4,
       "forks_count": 0,
       "language": "TypeScript"
@@ -70,7 +70,7 @@
   "lastPR": null,
   "contributions": {
     "total": {
-      "lastYear": 196
+      "lastYear": 198
     },
     "contributions": [
       {
@@ -1915,10 +1915,15 @@
       },
       {
         "date": "2026-12-10",
+        "count": 2,
+        "level": 1
+      },
+      {
+        "date": "2026-12-11",
         "count": 0,
         "level": 0
       }
     ]
   },
-  "fetched_at": "2026-12-10T13:33:57.682Z"
+  "fetched_at": "2026-12-11T08:58:25.096Z"
 }
