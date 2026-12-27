@@ -1,6 +1,6 @@
 {
   "user": {
-    "followers": 53,
+    "followers": 52,
     "following": 129,
     "public_repos": 6,
     "html_url": "https://github.com/Baretta-bit-byte"
@@ -11,7 +11,7 @@
       "name": "ogulcan-me",
       "description": "Personal Digital Garden & Portfolio — Next.js 16, Tailwind, Framer Motion, react-force-graph-2d",
       "html_url": "https://github.com/Baretta-bit-byte/ogulcan-me",
-      "pushed_at": "2026-12-26T21:23:50Z",
+      "pushed_at": "2026-12-27T04:24:56Z",
       "stargazers_count": 4,
       "forks_count": 0,
       "language": "TypeScript"
@@ -73,41 +73,6 @@
       "lastYear": 195
     },
     "contributions": [
-      {
-        "date": "2025-12-21",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-22",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-23",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-24",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-25",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-26",
-        "count": 0,
-        "level": 0
-      },
-      {
-        "date": "2025-12-27",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-28",
         "count": 0,
@@ -1927,8 +1892,13 @@
         "date": "2026-12-26",
         "count": 0,
         "level": 0
+      },
+      {
+        "date": "2026-12-27",
+        "count": 0,
+        "level": 0
       }
     ]
   },
-  "fetched_at": "2026-12-26T21:29:54.778Z"
+  "fetched_at": "2026-12-27T04:49:05.239Z"
 }
